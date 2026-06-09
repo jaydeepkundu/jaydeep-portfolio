@@ -386,27 +386,28 @@ transition duration-300">
         <div className="grid md:grid-cols-2 gap-8">
           {[
             {
-              title: "MERN Blog App",
-              desc: "Full stack blogging platform using React, Node.js & MongoDB.",
+              title: "Drowsiness Detection System",
+              desc: "Tech Stack: Python, Flask, OpenCV, Dlib, SciPy, Pygame."
+          ,
             },
-            {
-              title: "Animated Portfolio",
-              desc: "Modern hacker-style portfolio using Vite + Tailwind + Framer Motion.",
+          {
+            title: "AI-Powered Secure Hospital Management System",
+          desc: "Tech Stack: Python, Flask, Streamlit, SQL, Scikit-learn, Flower, SHA-256, bcrypt, REST API.",
             },
           ].map((project, index) => (
-            <motion.div
-              key={index}
-              whileHover={{ scale: 1.05 }}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="p-6 border border-green-400 rounded-lg hover:shadow-green-500/20 hover:shadow-xl transition"
-            >
-              <h4 className="text-xl text-white font-bold">
-                {project.title}
-              </h4>
-              <p className="text-gray-400 mt-3">{project.desc}</p>
-            </motion.div>
+          <motion.div
+            key={index}
+            whileHover={{ scale: 1.05 }}
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="p-6 border border-green-400 rounded-lg hover:shadow-green-500/20 hover:shadow-xl transition"
+          >
+            <h4 className="text-xl text-white font-bold">
+              {project.title}
+            </h4>
+            <p className="text-gray-400 mt-3">{project.desc}</p>
+          </motion.div>
           ))}
         </div>
       </section>
