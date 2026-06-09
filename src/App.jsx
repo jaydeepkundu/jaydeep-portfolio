@@ -216,7 +216,7 @@ function App() {
           <img
             src="/profile.jpg"
             alt="Jaydeep"
-            className="w-64 h-65 rounded-full border-4 border-green-400 object-cover shadow-lg shadow-green-500/20 hover:scale-105 transition duration-500 w-full -mt-10 md:-mt-2"
+            className="w-64 h-65 rounded-full border-4 border-green-400 object-cover shadow-lg shadow-green-500/20 hover:scale-105 transition duration-500 "
           />
         </div>
       </section>
