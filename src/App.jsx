@@ -154,12 +154,12 @@ function App() {
       {/* ================= HERO ================= */}
       <section
         id="home"
-        className="min-h-screen flex flex-col md:flex-row items-center justify-center gap-10 px-8 md:px-20"
+        className="min-h-screen flex flex-col md:flex-row items-center justify-center gap-10 px-4 md:px-20 pt-20 text-center md:text-left"
       >
         {/* LEFT SIDE TEXT */}
-        <div className="flex-1">
-          <h2 className="text-4xl md:text-6xl font-bold">
-            Hi, I'm <br></br><span className="text-white">Jaydeep Kundu</span>
+        <div className="flex-1 w-full text-center md:text-left px-4 ">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 py-4">
+            Hi, I'm <br></br><span className="text-white block">Jaydeep Kundu</span>
           </h2>
 
           <TypeAnimation
@@ -216,7 +216,7 @@ function App() {
           <img
             src="/profile.jpg"
             alt="Jaydeep"
-            className="w-64 h-65 rounded-full border-4 border-green-400 object-cover shadow-lg shadow-green-500/20 hover:scale-105 transition duration-500"
+            className="w-64 h-65 rounded-full border-4 border-green-400 object-cover shadow-lg shadow-green-500/20 hover:scale-105 transition duration-500 w-full -mt-10 md:-mt-2"
           />
         </div>
       </section>
