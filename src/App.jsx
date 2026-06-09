@@ -428,10 +428,10 @@ transition duration-300">
             {/* Email */}
             <div
               onClick={() => copyToClipboard("jaydeepkundu22@gmail.com", "email")}
-              className="flex items-center gap-4 cursor-pointer hover:text-red-400 transition duration-300"
+              className="flex items-center gap-3 cursor-pointer hover:text-red-400 transition duration-300"
             >
-              <FaEnvelope className="text-2xl" />
-              <span>jaydeepkundu22@gmail.com</span>
+              <FaEnvelope className="text-xl md:text-2xl shrink-0" />
+              <span className="break-all text-sm md:text-lg">jaydeepkundu22@gmail.com</span>
 
               {copied === "email" && (
                 <span className="text-sm text-green-400 animate-pulse ml-2">
