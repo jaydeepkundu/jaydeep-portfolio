@@ -300,11 +300,6 @@ transition duration-300">
               </div>
 
               <div className="flex items-center gap-3">
-                <SiExpress className="text-gray-300 text-2xl" />
-                <span>Express.js</span>
-              </div>
-
-              <div className="flex items-center gap-3">
                 <SiMongodb className="text-green-400 text-2xl" />
                 <span>MongoDB</span>
               </div>
@@ -388,26 +383,26 @@ transition duration-300">
             {
               title: "Drowsiness Detection System",
               desc: "Tech Stack: Python, Flask, OpenCV, Dlib, SciPy, Pygame."
-          ,
+              ,
             },
-          {
-            title: "AI-Powered Secure Hospital Management System",
-          desc: "Tech Stack: Python, Flask, Streamlit, SQL, Scikit-learn, Flower, SHA-256, bcrypt, REST API.",
+            {
+              title: "AI-Powered Secure Hospital Management System",
+              desc: "Tech Stack: Python, Flask, Streamlit, SQL, Scikit-learn, Flower, SHA-256, bcrypt, REST API.",
             },
           ].map((project, index) => (
-          <motion.div
-            key={index}
-            whileHover={{ scale: 1.05 }}
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="p-6 border border-green-400 rounded-lg hover:shadow-green-500/20 hover:shadow-xl transition"
-          >
-            <h4 className="text-xl text-white font-bold">
-              {project.title}
-            </h4>
-            <p className="text-gray-400 mt-3">{project.desc}</p>
-          </motion.div>
+            <motion.div
+              key={index}
+              whileHover={{ scale: 1.05 }}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5 }}
+              className="p-6 border border-green-400 rounded-lg hover:shadow-green-500/20 hover:shadow-xl transition"
+            >
+              <h4 className="text-xl text-white font-bold">
+                {project.title}
+              </h4>
+              <p className="text-gray-400 mt-3">{project.desc}</p>
+            </motion.div>
           ))}
         </div>
       </section>
